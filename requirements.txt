@@ -1,0 +1,8 @@
+kurigram
+aiohttp
+TgCrypto
+motor
+telethon
+python-dotenv
+pymongo
+pytz
